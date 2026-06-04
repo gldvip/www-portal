@@ -1,0 +1,17 @@
+services:
+  www-portal:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: www-portal
+    restart: unless-stopped
+    ports:
+      - "3002:3002"
+    environment:
+      - NODE_ENV=production
+    networks:
+      - www-network
+
+networks:
+  www-network:
+    driver: bridge
