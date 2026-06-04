@@ -67,7 +67,7 @@ export default function Footer() {
             <h3 className="font-semibold text-white mb-4">联系方式</h3>
             <ul className="space-y-3">
               <li className="text-sm text-gray-400">
-                🐟 闲鱼搜索：AI工具安装服务
+                📱 手机/微信：15234183071
               </li>
               <li className="text-sm text-gray-400">
                 ⏰ 工作时间：9:00-22:00
